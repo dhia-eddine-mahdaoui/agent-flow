@@ -1,0 +1,5 @@
+/* Page transitions */
+.page-transition {
+    animation: fadeIn 0.35s ease both;
+    min-height: 100vh;
+}
